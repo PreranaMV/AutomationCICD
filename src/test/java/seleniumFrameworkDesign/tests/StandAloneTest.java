@@ -21,7 +21,7 @@ public class StandAloneTest {
 	//Ammuu123
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-
+            //new comments are added for testing purpose
 	    String productName = "ZARA COAT 3";
 		WebDriverManager.chromedriver().setup();
 		WebDriver driver = new ChromeDriver();
